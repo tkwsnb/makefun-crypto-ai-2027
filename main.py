@@ -1,3 +1,5 @@
+"""Write one bold 2027 crypto and AI prediction line to /output/entry.txt."""
+
 from pathlib import Path
 
 PREDICTION_CLAUSE = (
@@ -9,10 +11,10 @@ ENTRY_TEXT = ", ".join((PREDICTION_CLAUSE, PUNCHLINE_CLAUSE))
 OUTPUT_PATH = Path("/output/entry.txt")
 
 
-def main() -> None:
+def write_entry() -> None:
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_bytes(ENTRY_TEXT.encode("utf-8"))
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
